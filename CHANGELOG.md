@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-10 · GitHub 建仓
+
+- 仓库：`dujeongil-galaxy/android-daily-checkin-reminder`，SEO 关键词为 Android / daily check-in / reminder。
+- 首推 `5d4cda2`：仅源码 30 个文件；`.gitignore` 排除 `*.apk`、`*.aab`、`app/build/`、`.gradle/`、`local.properties`。
+- 未上传 APK，未发布 Package / Release；README 明确写明本仓库只保存源码。
+
 ## 2026-12-10 · v1.1 修复小米应用列表为空
 
 - 真机实测发现小米 / 红米在 `QUERY_ALL_PACKAGES` 之外还有独立的“获取应用列表”权限；未申请时 `getInstalledPackages` 只返回自身，列表为空。
