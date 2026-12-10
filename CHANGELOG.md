@@ -5,6 +5,7 @@
 - 仓库：`dujeongil-galaxy/android-daily-checkin-reminder`，SEO 关键词为 Android / daily check-in / reminder。
 - 首推 `5d4cda2`：仅源码 30 个文件；`.gitignore` 排除 `*.apk`、`*.aab`、`app/build/`、`.gradle/`、`local.properties`。
 - 未上传 APK，未发布 Package / Release；README 明确写明本仓库只保存源码。
+- 下载区提交 `013d361`：README 新增百度 / 夸克 / 蓝奏云 / UC 四个网盘外链与提取码；APK 仍不进仓库。
 
 ## 2026-12-10 · v1.1 修复小米应用列表为空
 
