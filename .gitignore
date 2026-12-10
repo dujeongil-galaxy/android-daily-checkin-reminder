@@ -1,0 +1,19 @@
+# Gradle / Android build artifacts
+.gradle/
+build/
+app/build/
+captures/
+release/
+
+# Local SDK config
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# APK / app packages are never committed here
+*.apk
+*.aab
+*.apex
