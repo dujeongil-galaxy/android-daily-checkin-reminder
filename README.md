@@ -60,3 +60,26 @@ node scripts/verify.mjs
 ## Keywords
 
 android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日签到提醒, app check-in tracker, offline reminder
+
+## 友链 / Friend Links
+
+同一账号下的其他项目（有 GitHub Pages 的挂网页，没网页的挂仓库页）：
+
+- [12321 投诉骚扰电话指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/)
+- [双休购 ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/)
+- [Git 与 GitHub 中文教程](https://github.com/dujeongil-galaxy/git-github-tutorial)
+- [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
+- [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
+- [隧道火灾怎么逃生](https://dujeongil-galaxy.github.io/tunnel-fire-escape/)
+- [投资理财五个公式笔记](https://github.com/dujeongil-galaxy/investment-formulas)
+- [两起恶性事件记录](https://dujeongil-galaxy.github.io/jp-attacks/)
+- [螃蟹有痛觉吗？](https://dujeongil-galaxy.github.io/crab-pain/)
+- [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
+- [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
+- [车载 ETC 与 NOA 收费对比](https://dujeongil-galaxy.github.io/etc-fee-comparison/)
+- [Visa / Mastercard 多币种余额账本](https://github.com/dujeongil-galaxy/visa-mastercard-balance-ledger)
+- [站点首页](https://dujeongil-galaxy.github.io/)
+- [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
+- [莆田系医院名单查询](https://dujeongil-galaxy.github.io/putian-hospital-list/)
+- [南京 2·23 高层火灾复盘](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/)
+- [车主年检维权指南](https://github.com/dujeongil-galaxy/baoli-nianjian-weiquan)
