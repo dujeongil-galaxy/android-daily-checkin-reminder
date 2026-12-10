@@ -4,7 +4,18 @@ A small offline Android app that reminds you to finish daily app check-ins. Scan
 
 纯本地 Android 小工具：授权读取本机应用列表，勾选每日要打卡的应用；在「今日待办」里点一下直接跳转对应 App，完成后勾选；到点提醒还有哪些没打卡。
 
-**Source-only repository: APK binaries are never committed or published here.** 本仓库只保存源码，不上传 APK；安装包的发布渠道由维护者另行提供。
+**Source-only repository: APK binaries are never committed or published here.** 本仓库只保存源码，不上传 APK；安装包通过下方网盘渠道分发。
+
+## Download / 下载
+
+APK 不随本仓库分发，请从以下任一网盘获取（Android 5.0+；安装时需允许安装未知来源应用）：
+
+| 渠道 | 链接 | 提取码 / 密码 |
+| --- | --- | --- |
+| 百度网盘 | https://pan.baidu.com/s/1JWXuX_CmXmGQhBN2B9fw-g?pwd=wgkt | wgkt |
+| 夸克网盘 | https://pan.quark.cn/s/c2dd1b84279f | Uv1d |
+| 蓝奏云 | https://wwaph.lanzouu.com/iVa0z4j8xjkj | 1234 |
+| UC 网盘 | https://drive.uc.cn/s/62bebb04cb494 | nRsS |
 
 ## Features
 
