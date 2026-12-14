@@ -70,6 +70,7 @@ android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日�
 - [Git 与 GitHub 中文教程](https://github.com/dujeongil-galaxy/git-github-tutorial)
 - [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
 - [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
 - [隧道火灾怎么逃生](https://dujeongil-galaxy.github.io/tunnel-fire-escape/)
 - [投资理财五个公式笔记](https://github.com/dujeongil-galaxy/investment-formulas)
 - [两起恶性事件记录](https://dujeongil-galaxy.github.io/jp-attacks/)
