@@ -101,5 +101,4 @@ android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日�
 
 ### 站点入口
 
-- [站点首页](https://dujeongil-galaxy.github.io/) — 同一账号下所有项目的入口
-
+- [站点首页](https://dujeongil-galaxy.github.io/) —— 同一账号下所有项目的入口
