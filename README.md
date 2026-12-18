@@ -61,28 +61,45 @@ node scripts/verify.mjs
 
 android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日签到提醒, app check-in tracker, offline reminder
 
-## 友链 / Friend Links
+## 友链
 
-同一账号下的其他项目（有 GitHub Pages 的挂网页，没网页的挂仓库页）：
+同一账号下的其他项目（有 GitHub Pages 的挂网页，没网页的挂仓库页），按建站时间从旧到新排列。
 
-- [12321 投诉骚扰电话指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/)
-- [双休购 ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/)
+### 教程 · 工具 · 理财
+
+- [投资理财五个公式笔记](https://github.com/dujeongil-galaxy/investment-formulas/blob/main/formulas.md)
 - [Git 与 GitHub 中文教程](https://github.com/dujeongil-galaxy/git-github-tutorial)
-- [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
-- [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
-- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
+- [Visa / Mastercard 多币种余额账本](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/)
+- [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
+
+### 安全 · 维权 · 应急
+
 - [隧道火灾怎么逃生](https://dujeongil-galaxy.github.io/tunnel-fire-escape/)
-- [投资理财五个公式笔记](https://github.com/dujeongil-galaxy/investment-formulas)
-- [两起恶性事件记录](https://dujeongil-galaxy.github.io/jp-attacks/)
+- [隧道 · 九十秒](https://dujeongil-galaxy.github.io/tunnel-fire-escape-sim/)
+- [12321 投诉骚扰电话指南](https://dujeongil-galaxy.github.io/12321-complaint-guide/)
+- [南京 2·23 高层火灾复盘](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/)
+- [车主年检维权指南](https://dujeongil-galaxy.github.io/baoli-nianjian-weiquan/)
+- [手机被盗应急指南](https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/)
+
+### 社会事件 · 公共议题
+
+- [莆田系医院名单查询](https://dujeongil-galaxy.github.io/putian-hospital-list/)
 - [螃蟹有痛觉吗？](https://dujeongil-galaxy.github.io/crab-pain/)
+- [两起恶性事件记录](https://dujeongil-galaxy.github.io/jp-attacks/)
+- [戒网瘾学校之后](https://dujeongil-galaxy.github.io/internet-addiction-camps/)
+- [师生冲突对比](https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/)
+- [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
+- [家庭教育 · 女儿勇敢自信话题](https://dujeongil-galaxy.github.io/daughter-brave-over-docile/)
+
+### 数据 · 观察 · 随笔
+
+- [车载 ETC 与 NOA 收费对比](https://dujeongil-galaxy.github.io/etc-fee-comparison/)
+- [双休购 ShuangxiuGo](https://dujeongil-galaxy.github.io/shuangxiugou/)
+- [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
 - [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
 - [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
-- [车载 ETC 与 NOA 收费对比](https://dujeongil-galaxy.github.io/etc-fee-comparison/)
-- [Visa / Mastercard 多币种余额账本](https://github.com/dujeongil-galaxy/visa-mastercard-balance-ledger)
-- [站点首页](https://dujeongil-galaxy.github.io/)
-- [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
-- [莆田系医院名单查询](https://dujeongil-galaxy.github.io/putian-hospital-list/)
-- [南京 2·23 高层火灾复盘](https://dujeongil-galaxy.github.io/nanjing-223-highrise-fire/)
-- [车主年检维权指南](https://github.com/dujeongil-galaxy/baoli-nianjian-weiquan)
-- [手机被偷了应急清单](https://dujeongil-galaxy.github.io/phone-stolen-emergency-guide/)
-- [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
+
+### 站点入口
+
+- [站点首页](https://dujeongil-galaxy.github.io/) — 同一账号下所有项目的入口
+
