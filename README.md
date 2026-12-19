@@ -91,6 +91,7 @@ android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日�
 - [师生冲突对比](https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/)
 - [家庭教育 · Switch 退货话题讨论](https://dujeongil-galaxy.github.io/parenting-switch-refund-debate/)
 - [家庭教育 · 女儿勇敢自信话题](https://dujeongil-galaxy.github.io/daughter-brave-over-docile/)
+- [吉首校园正当防卫案](https://dujeongil-galaxy.github.io/jishou-defense-case/)
 
 ### 数据 · 观察 · 随笔
 
