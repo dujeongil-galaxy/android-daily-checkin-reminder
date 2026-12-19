@@ -71,6 +71,7 @@ android daily check-in reminder, daily checkin app, 每日打卡提醒, 每日�
 - [Git 与 GitHub 中文教程](https://github.com/dujeongil-galaxy/git-github-tutorial)
 - [Visa / Mastercard 多币种余额账本](https://dujeongil-galaxy.github.io/visa-mastercard-balance-ledger/)
 - [计算机网络入门教程](https://dujeongil-galaxy.github.io/computer-network-beginner-guide/)
+- [Windows 安装原理](https://dujeongil-galaxy.github.io/windows-install-principle/)
 
 ### 安全 · 维权 · 应急
 
