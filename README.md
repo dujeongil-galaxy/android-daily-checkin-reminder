@@ -12,7 +12,7 @@ APK 不随本仓库分发，请从以下任一网盘获取（Android 5.0+；安�
 
 | 渠道 | 链接 | 提取码 / 密码 |
 | --- | --- | --- |
-| 百度网盘 | https://pan.baidu.com/s/1JWXuX_CmXmGQhBN2B9fw-g?pwd=wgkt | wgkt |
+| 百度网盘 | https://pan.baidu.com/s/1JWXuX_CmXmGQhBN2B9fw-g | wgkt |
 | 夸克网盘 | https://pan.quark.cn/s/c2dd1b84279f | Uv1d |
 | 蓝奏云 | https://wwaph.lanzouu.com/iVa0z4j8xjkj | 1234 |
 | UC 网盘 | https://drive.uc.cn/s/62bebb04cb494 | nRsS |
