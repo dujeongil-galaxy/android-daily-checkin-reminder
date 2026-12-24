@@ -1,5 +1,7 @@
 # Android Daily Check-in Reminder（每日打卡提醒）
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 A small offline Android app that reminds you to finish daily app check-ins. Scan installed apps, choose which ones need check-in, mark today's completed items, tap an unfinished item to launch its app instantly, and get a local daily notification.
 
 纯本地 Android 小工具：授权读取本机应用列表，勾选每日要打卡的应用；在「今日待办」里点一下直接跳转对应 App，完成后勾选；到点提醒还有哪些没打卡。
